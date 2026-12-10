@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brasil Joga · Comitê de Esportes Eletrônicos Brasileiro</title>
+  <meta name="description" content="Brasil Joga é a marca do Comitê de Esportes Eletrônicos Brasileiro (CEEB), associação civil sem fins econômicos dedicada ao desenvolvimento dos esportes eletrônicos no Brasil.">
+  <meta property="og:title" content="Brasil Joga · CEEB">
+  <meta property="og:description" content="Comitê de Esportes Eletrônicos Brasileiro. Em breve.">
+  <meta property="og:image" content="https://brasiljoga.com.br/assets/og-ceeb.png">
+  <meta property="og:url" content="https://brasiljoga.com.br/">
+  <meta name="theme-color" content="#01553D">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <style>
+    @font-face { font-family: "Montserrat"; font-weight: 500; font-display: swap; src: url("assets/montserrat-latin-500-normal.woff2") format("woff2"); }
+    @font-face { font-family: "Montserrat"; font-weight: 700; font-display: swap; src: url("assets/montserrat-latin-700-normal.woff2") format("woff2"); }
+    :root { --verde: #01553D; --ouro: #D5A632; --azul: #0B4067; --texto: #0A3B2B; --suave: #5B6F66; }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { height: 100%; }
+    body {
+      font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--texto); background: #FFFFFF;
+      display: flex; flex-direction: column; min-height: 100vh;
+    }
+    main {
+      flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 48px 24px 32px; text-align: center;
+    }
+    .logo { width: min(300px, 62vw); height: auto; display: block; }
+    .carregando { margin-top: 40px; width: min(260px, 60vw); }
+    .barra { height: 4px; border-radius: 2px; background: #E8EEEB; overflow: hidden; position: relative; }
+    .barra::after {
+      content: ""; position: absolute; inset: 0 auto 0 0; width: 38%;
+      background: linear-gradient(90deg, var(--verde), var(--ouro), var(--azul));
+      border-radius: 2px; animation: corre 1.8s cubic-bezier(.65,0,.35,1) infinite;
+    }
+    @keyframes corre { 0% { transform: translateX(-100%); } 100% { transform: translateX(265%); } }
+    .status { margin-top: 14px; font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--verde); }
+    footer {
+      border-top: 1px solid #E8EEEB; padding: 22px 24px 28px; text-align: center;
+      font-size: 12.5px; line-height: 1.7; color: var(--suave);
+    }
+    footer strong { color: var(--texto); font-weight: 700; }
+    footer a { color: var(--verde); font-weight: 700; text-decoration: none; }
+    footer a:hover, footer a:focus-visible { text-decoration: underline; }
+    .missao { max-width: 640px; margin: 0 auto 10px; }
+    @media (prefers-reduced-motion: reduce) {
+      .barra::after { animation: none; width: 100%; opacity: .5; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="assets/ceeb-logo.svg" alt="CEEB · Comitê de Esportes Eletrônicos Brasileiro" width="300" height="330">
+    <div class="carregando" role="status" aria-label="Site em construção">
+      <div class="barra" aria-hidden="true"></div>
+      <p class="status">Em breve</p>
+    </div>
+  </main>
+  <footer>
+    <p class="missao">Promover o desenvolvimento sustentável dos esportes eletrônicos brasileiros, protegendo e valorizando seus participantes, ampliando oportunidades, fortalecendo organizações e conectando esporte, educação, tecnologia e inovação.</p>
+    <p><strong>Brasil Joga</strong> é a marca do <strong>Comitê de Esportes Eletrônicos Brasileiro (CEEB)</strong>, associação civil sem fins econômicos.</p>
+    <p>
+      <!-- CNPJ: preencher quando emitido -->
+      Sede: Brasília, DF
+      · Instagram <a href="https://www.instagram.com/obrasiljoga/" rel="noopener">@obrasiljoga</a>
+    </p>
+  </footer>
+</body>
+</html>
